@@ -9,3 +9,4 @@
 
 ## نحوه اجرا
 فقط فایل `index.html` را در مرورگر باز کنید.
+https://roadmap.sh/projects/single-page-cv
